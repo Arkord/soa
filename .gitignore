@@ -1,0 +1,57 @@
+# ======================
+# Node.js
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ======================
+# Environment variables
+# ======================
+.env
+
+# ======================
+# Build / cache
+# ======================
+dist/
+build/
+.tmp/
+.cache/
+
+# ======================
+# Express / logs
+# ======================
+logs/
+*.log
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ======================
+# IDEs / Editors
+# ======================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ======================
+# Coverage / tests
+# ======================
+coverage/
+
+# ======================
+# Optional
+# ======================
+.env.local
+.env.production
+.env.development
